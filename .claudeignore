@@ -1,0 +1,104 @@
+# Build artifacts
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.vercel/
+.netlify/
+__pycache__/
+*.pyc
+*.pyo
+*.class
+*.o
+*.obj
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+vendor/
+venv/
+.venv/
+env/
+
+# Package manager caches
+.cache/
+.turbo/
+*.tsbuildinfo
+.parcel-cache/
+.webpack/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test output
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+prisma/migrations/
+
+# Media & binaries (high token cost, no value)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.ico
+*.svg
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.pdf
+
+# IDE
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lock files (massive token waste)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+Pipfile.lock
+poetry.lock
+composer.lock
+Gemfile.lock
+Cargo.lock
+
+# Generated code
+*.generated.*
+*.min.js
+*.min.css
+*.map

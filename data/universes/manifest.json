@@ -1,0 +1,10 @@
+{
+  "nasdaq100": [
+    {
+      "effective_date": "2025-12-22",
+      "path": "data\\universes\\nasdaq100\\2025-12-22.json",
+      "symbol_count": 97,
+      "source": "seeded"
+    }
+  ]
+}
